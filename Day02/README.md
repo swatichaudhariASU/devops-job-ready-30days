@@ -53,5 +53,5 @@ git add Day02/README.md
 Step 3: Commit with message(This saves your changes locally.)
 git commit -m "Day 2: Linux basics notes and practice"
 
-Step 6: Push to GitHub( Your Day02 will be uploaded to GitHub.)
+Step 4: Push to GitHub( Your Day02 will be uploaded to GitHub.)
 git push
