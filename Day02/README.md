@@ -37,3 +37,21 @@ grep is used to search specific text in logs or files.
 Examples:
 grep "Line2" logs/app.log
 grep "New" logs/app.log
+
+
+
+Git:::::::
+Step 1: Check what changed (Status)
+git status
+
+Step 2: Add changes (Stage)
+git add 
+This adds all new/changed files.
+(If you want only one file add:)
+git add Day02/README.md
+
+Step 3: Commit with message(This saves your changes locally.)
+git commit -m "Day 2: Linux basics notes and practice"
+
+Step 6: Push to GitHub( Your Day02 will be uploaded to GitHub.)
+git push
